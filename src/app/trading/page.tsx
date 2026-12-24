@@ -4,7 +4,7 @@ import { readPerformance } from './read'
 import Calendar from './Calendar'
 import styles from './tracker.module.css'
 
-export const revalidate = 1800
+export const revalidate = 43200
 export const metadata = {
   title: 'Trading performance | Daniel Cross',
   description: 'Percentage returns for a live Polymarket market-making experiment.',
@@ -23,7 +23,7 @@ export default async function Trading() {
       <footer>
         <h2>How returns are calculated</h2>
         <p>Each day compares the latest equity reading with the previous UTC day’s closing reading. On launch or after a gap, the first reading sets the baseline.</p>
-        <p>Open positions use the lower of cost and current market value. Deposits and withdrawals affect returns. The tracker updates every 30 minutes and excludes paper trades.</p>
+        <p>Open positions use the lower of cost and current market value. Deposits and withdrawals affect returns. The tracker updates at midnight and noon Stockholm time. Paper trades are excluded.</p>
       </footer>
     </main>
   )

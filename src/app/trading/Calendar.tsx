@@ -23,7 +23,8 @@ export default function Calendar({ data }: { data: CalendarData }) {
   const { daily, observed, history, today } = current
   const [delayed, setDelayed] = useState(false)
   useEffect(() => {
-    const timeout = setTimeout(() => setDelayed(true), Math.max(0, observed * 1000 + 3600000 - Date.now()))
+    // Allow for a 13-hour interval when Stockholm leaves daylight saving time.
+    const timeout = setTimeout(() => setDelayed(true), Math.max(0, observed * 1000 + 14 * 60 * 60 * 1000 - Date.now()))
     return () => clearTimeout(timeout)
   }, [observed])
   const latest = Math.floor(observed / 86400)
