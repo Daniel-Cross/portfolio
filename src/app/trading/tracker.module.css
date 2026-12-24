@@ -1,0 +1,55 @@
+.tracker {
+  --t-body: 13px;
+  --t-title: 15px;
+  --t-heading: 17px;
+  --t-figure: 22px;
+  --t-display: 28px;
+  --t-display-lg: 34px;
+  --t-display-xl: 40px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-7: 32px;
+  --s-8: 40px;
+  max-width: 840px;
+  margin: auto;
+  padding: var(--s-7) var(--s-5) var(--s-8);
+  font-size: var(--t-title);
+  font-variant-numeric: tabular-nums;
+}
+.tracker header, .tracker dt, .tracker table, .tracker section p {
+  font: 400 12px/1.5 var(--f-label);
+}
+.tracker header {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+  margin-bottom: var(--s-8);
+}
+.tracker h1 { font-size: clamp(var(--t-display), 5vw, var(--t-display-xl)); font-weight: 500; letter-spacing: -.03em; line-height: 1.2; }
+.tracker h2 { font-size: var(--t-heading); font-weight: 500; }
+.tracker p { color: var(--mute); margin-top: var(--s-2); max-width: 65ch; }
+.tracker section { margin: var(--s-7) 0; }
+.tracker dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  padding: var(--s-6) 0;
+  border-block: 1px solid var(--hair);
+}
+.tracker dt { color: var(--mute); }
+.tracker dd { font-size: clamp(var(--t-figure), 4vw, var(--t-display-lg)); letter-spacing: -.03em; font-weight: 500; margin-top: var(--s-2); overflow-wrap: anywhere; }
+.tracker table { width: 100%; border-collapse: collapse; margin-top: var(--s-3); }
+.tracker th { font-weight: 400; color: var(--mute); }
+.tracker td, .tracker th { text-align: left; padding: var(--s-3) 0; border-bottom: 1px solid var(--hair); }
+.tracker tr > :nth-child(2) { width: 44%; text-align: center; }
+.tracker tr > :last-child { text-align: right; }
+.tracker td div { height: 16px; position: relative; }
+.tracker td div::before { content: ''; position: absolute; left: 50%; inset-block: 0; border-left: 1px solid var(--shade); }
+.tracker i { position: absolute; inset-block: 4px; }
+.tracker footer { padding-top: var(--s-6); border-top: 1px solid var(--hair); font-size: var(--t-body); }
+
+.tracker dd :global(.bk-delta) { display: inline-flex; align-items: center; gap: var(--s-2); }
+.tracker dd :global(.bk-sr) { position: absolute; clip-path: inset(50%); }
+.tracker dd [data-tone="bad"] svg { color: var(--hot); }
