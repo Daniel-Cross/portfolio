@@ -11,9 +11,9 @@ export const projects: ProjectCard[] = [
   {
     slug: 'polymarket',
     name: 'Polymarket Trading Bot',
-    status: 'Live experiment',
-    text: 'A bot that places bids on both sides of sports prediction markets. I track its daily returns and overall performance in public.',
-    links: [{ label: 'View tracker', href: '/trading' }],
+    status: 'Research project',
+    text: 'I built a bot to study how prices move during live sports and test when to bid on each side of a prediction market.',
+    links: [],
     banner: { src: '/work/market-depth.svg', alt: '', fit: 'center' },
   },
   {

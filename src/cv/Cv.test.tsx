@@ -34,8 +34,9 @@ test('the name is the switch for the hidden tune', () => {
   expect(screen.queryByRole('button', { name: 'Play a hidden tune' })).toBeNull()
 })
 
-test('the trading bot links to the public tracker from Projects', () => {
+test('the trading bot stays in Projects without a public tracker', () => {
   render(<Cv />)
   const projects = screen.getByRole('region', { name: 'Projects' })
-  expect(within(projects).getByRole('link', { name: 'View tracker' })).toHaveAttribute('href', '/trading')
+  expect(within(projects).getByText('Polymarket Trading Bot')).toBeInTheDocument()
+  expect(projects.querySelector('a[href="/trading"]')).toBeNull()
 })
