@@ -312,22 +312,6 @@ html:not([data-era]) .hero h1 {
   font-size: 15.5px;
 }
 
-@media (min-width: 761px) {
-  .project:first-child {
-    grid-column: 1 / -1;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 44%;
-    column-gap: 28px;
-  }
-
-  .project:first-child .banner {
-    grid-column: 2;
-    grid-row: 1 / 4;
-    height: auto;
-    margin: -30px -30px -30px 0;
-  }
-}
-
 /* narrow */
 @media (max-width: 760px) {
   .grid {
@@ -402,6 +386,15 @@ html:not([data-era]) .hero h1 {
 
   .grid--4 {
     grid-template-columns: repeat(4, 1fr);
+  }
+
+  .project:nth-child(-n + 2) {
+    grid-column: span 2;
+  }
+
+  .project:nth-child(-n + 2) .banner {
+    height: auto;
+    aspect-ratio: 2.18;
   }
 
   .work {

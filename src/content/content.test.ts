@@ -14,7 +14,9 @@ test('work cards are the seven agreed, in order', () => {
 })
 
 test('projects appear in portfolio order', () => {
-  expect(projects.map((p) => p.name)).toEqual(['Polymarket Trading Bot', 'Football Alpha', 'Haven', 'Neo', 'Bandwagon'])
+  expect(projects.map((p) => p.name)).toEqual([
+    'Polymarket Trading Bot', 'Magical Freekicks', 'iFast', 'Football Alpha', 'Haven', 'Bandwagon',
+  ])
 })
 
 test('no placeholders or unverified chain claims anywhere', () => {

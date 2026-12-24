@@ -17,6 +17,22 @@ export const projects: ProjectCard[] = [
     banner: { src: '/work/market-depth.svg', alt: '', fit: 'center' },
   },
   {
+    slug: 'magical-freekicks',
+    name: 'Magical Freekicks',
+    status: 'iPhone and iPad',
+    text: 'A football game where you time the height, aim and curl of each free kick. Practise a single shot or play through a career.',
+    links: [{ label: 'View game', href: '/magical-freekicks.html' }],
+    banner: { src: '/magical-freekicks/shot.webp', alt: 'A free kick with the curl meter active', fit: 'center' },
+  },
+  {
+    slug: 'ifast',
+    name: 'iFast',
+    status: 'On the App Store',
+    text: 'An intermittent fasting timer for iPhone and Apple Watch. Start a fast with one tap and follow your progress from a Home Screen widget.',
+    links: [{ label: 'App Store', href: 'https://apps.apple.com/app/id6761576988' }],
+    banner: { src: '/work/ifast.webp', alt: '', fit: 'center' },
+  },
+  {
     slug: 'football-alpha',
     name: 'Football Alpha',
     status: 'Early access',
@@ -34,13 +50,6 @@ export const projects: ProjectCard[] = [
       { label: 'Website', href: 'https://www.safehaven.dev' },
     ],
     banner: { src: '/work/haven.jpg', alt: 'Haven App Store screenshots' },
-  },
-  {
-    slug: 'neo',
-    name: 'Neo',
-    text: 'Pay friends, request money and split bills on Solana. Your wallet lives on your phone; Neo never holds your money.',
-    links: [],
-    banner: { src: '/work/neo.png', alt: 'Neo splash screen', fit: 'center' },
   },
   {
     slug: 'bandwagon',
