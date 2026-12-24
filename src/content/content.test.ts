@@ -13,8 +13,8 @@ test('work cards are the seven agreed, in order', () => {
   ])
 })
 
-test('projects are the four agreed, in order', () => {
-  expect(projects.map((p) => p.name)).toEqual(['Football Alpha', 'Haven', 'Neo', 'Bandwagon'])
+test('projects appear in portfolio order', () => {
+  expect(projects.map((p) => p.name)).toEqual(['Polymarket Trading Bot', 'Football Alpha', 'Haven', 'Neo', 'Bandwagon'])
 })
 
 test('no placeholders or unverified chain claims anywhere', () => {
@@ -29,5 +29,5 @@ test('every proof link is https and MetaMask links its pull requests', () => {
 })
 
 test('Bandwagon has no links', () => {
-  expect(projects[3].links).toEqual([])
+  expect(projects.find((p) => p.slug === 'bandwagon')?.links).toEqual([])
 })

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" fill="none">
+  <rect width="640" height="320" fill="#152529"/>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M0 32V0H32" stroke="#b1cdc3" stroke-opacity=".2"/>
+  </pattern>
+  <rect width="640" height="320" fill="url(#grid)"/>
+  <path d="M320 0V320" stroke="#dae6de" stroke-dasharray="4 6" opacity=".65"/>
+  <g stroke-width="4" stroke-linejoin="round" fill-opacity=".22">
+    <path d="M-4 54H68V80H96V98H160V130H194V172H242V193H257V217H289V269H302V326H-4Z" fill="#41d2ae" stroke="#6ee4be"/>
+    <path d="M644 33H576V65H554V89H495V105H472V161H422V178H403V210H368V247H340V326H644Z" fill="#fe6633" stroke="#ff8960"/>
+  </g>
+  <circle cx="242" cy="193" r="7" fill="#a8ffdd"/>
+  <circle cx="403" cy="210" r="7" fill="#ffc1a8"/>
+</svg>

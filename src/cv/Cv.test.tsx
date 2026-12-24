@@ -33,3 +33,9 @@ test('the name is the switch for the hidden tune', () => {
   expect(screen.getByRole('heading', { level: 1 })).toHaveAttribute('data-secret')
   expect(screen.queryByRole('button', { name: 'Play a hidden tune' })).toBeNull()
 })
+
+test('the trading bot links to the public tracker from Projects', () => {
+  render(<Cv />)
+  const projects = screen.getByRole('region', { name: 'Projects' })
+  expect(within(projects).getByRole('link', { name: 'View tracker' })).toHaveAttribute('href', '/trading')
+})

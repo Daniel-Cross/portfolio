@@ -9,6 +9,14 @@ export type ProjectCard = {
 
 export const projects: ProjectCard[] = [
   {
+    slug: 'polymarket',
+    name: 'Polymarket Trading Bot',
+    status: 'Live experiment',
+    text: 'A bot that places bids on both sides of sports prediction markets. I track its daily returns and overall performance in public.',
+    links: [{ label: 'View tracker', href: '/trading' }],
+    banner: { src: '/work/market-depth.svg', alt: '', fit: 'center' },
+  },
+  {
     slug: 'football-alpha',
     name: 'Football Alpha',
     status: 'Early access',

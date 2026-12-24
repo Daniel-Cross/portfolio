@@ -1,3 +1,7 @@
+:global(body):has(.tracker) {
+  overflow-y: auto;
+}
+
 .tracker {
   --t-body: 13px;
   --t-title: 15px;
